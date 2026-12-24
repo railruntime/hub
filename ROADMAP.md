@@ -2,6 +2,8 @@
 
 ## Now
 
+Exercise [local process pairing](README.md#connect-a-local-process-to-dispatcher), independent point reports and timeout recovery with Dispatcher.
+
 Run the host-only [turnout bench](README.md) and compare its decisions with the shared example in the protocol repository. Exercise a stuck turnout, occupied block, stale feedback, lost acknowledgement and reconnect.
 
 ## Next
